@@ -7,6 +7,7 @@ toc: false
 
 {% timeline 2026, #6EA6FE %}
 <!-- timeline 12 月 -->
+- [12-06](https://www.bilibili.com/video/BV1VTCuzrEcD) 视频：我怎么感觉小米澎湃OS4是个半成品？小米15升级OS4体验分享
 - [12-03](https://github.com/TATZhaohn/BluetoothTray) GitHub 项目：BluetoothTray
 <!-- endtimeline -->
 <!-- timeline 11 月 -->
