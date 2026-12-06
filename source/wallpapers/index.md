@@ -18,9 +18,9 @@ top_img: /img/top-plain.png
 
 <div class="wp-grid6">
 <div class="wp-month"><b>2026-12</b><span>1 张</span></div>
-<a class="wallpaper-item" href="https://img.tatzhao.top/wallpapers/2026-12/6bf42dfa0a5a6a21.webp" target="_blank" rel="noopener" title="IMG_20261120_040537.webp">
-  <img src="/img/wallpapers/thumbs/6bf42dfa0a5a6a21.webp" alt="IMG_20261120_040537.webp" loading="lazy" width="1372" height="3053">
-  <span>1372 × 3053</span>
+<a class="wallpaper-item" href="https://img.tatzhao.top/wallpapers/2026-12/72e236f2978cf3b5.png" target="_blank" rel="noopener" title="IMG_20261120_040537.png">
+  <img src="/img/wallpapers/thumbs/72e236f2978cf3b5.webp" alt="IMG_20261120_040537.png" loading="lazy" width="3539" height="7875">
+  <span>3539 × 7875</span>
 </a>
 <div class="wp-month"><b>2026-11</b><span>1 张</span></div>
 <a class="wallpaper-item" href="https://img.tatzhao.top/wallpapers/2026-11/ba130dccf48d87d2.png" target="_blank" rel="noopener" title="IMG_20261106_155946.png">
