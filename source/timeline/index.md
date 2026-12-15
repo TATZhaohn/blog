@@ -7,8 +7,8 @@ toc: false
 
 {% timeline 2026, #6EA6FE %}
 <!-- timeline 12 月 -->
+- [12-16](https://github.com/TATZhaohn/BluetoothTray) GitHub 项目：BluetoothTray
 - [12-06](https://www.bilibili.com/video/BV1VTCuzrEcD) 视频：我怎么感觉小米澎湃OS4是个半成品？小米15升级OS4体验分享
-- [12-03](https://github.com/TATZhaohn/BluetoothTray) GitHub 项目：BluetoothTray
 <!-- endtimeline -->
 <!-- timeline 11 月 -->
 - [11-18](https://www.bilibili.com/video/BV1gCs66YEtH) 视频：支持AVS 60W的小方块! 酷态科CP6电能充Mini体验分享
