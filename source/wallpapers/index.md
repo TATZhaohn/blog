@@ -1288,6 +1288,15 @@ top_img: /img/top-plain.png
 
 Wallpaper Engine 相关的壁纸，下方为预览缩略图，点开后显示为带壁纸名称的截图，请前往 Wallpaper Engine 创意工坊搜索图片中的对应名字下载。
 
+### 2026-12（1）
+
+<div class="wallpaper-grid wallpaper-grid--we">
+<a class="wallpaper-item" href="https://img.tatzhao.top/wallpapers/we/jinyingyao-info.webp" target="_blank" rel="noopener" title="蓝色星原旅遥_斩尽妖影">
+  <img src="/img/wallpapers/we-jinyingyao.webp" alt="蓝色星原旅遥_斩尽妖影" loading="lazy" width="600" height="337">
+  <span>蓝色星原旅遥_斩尽妖影</span>
+</a>
+</div>
+
 ### 2025-03（1）
 
 <div class="wallpaper-grid wallpaper-grid--we">
