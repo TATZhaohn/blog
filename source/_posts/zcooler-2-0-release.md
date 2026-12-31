@@ -62,10 +62,6 @@ ZCooler 是一个能自动运行的智能笔记本风压式散热器：ESP32 主
 - [GitHub Releases · ZCooler-V2.0](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler/releases/tag/ZCooler-V2.0)
 - `ZCooler-2.0-Hover-Lite.zip`：轻量版，需安装 .NET 10 Desktop Runtime x64
   - 8,638,298 字节 · SHA-256 `9DAE8E1D603C92DBA7634B99F12075144485C27E857BF1B26A66663A879DAB99`
-- `ZCooler-2.0-Hover-Standalone.zip`：独立版，内含 .NET 10
-  - 82,860,511 字节 · SHA-256 `8B95FD9194F287AED0C8598B0D81E53D65C7F3EE6C27F7B7870F7E869E8AFD31`
-- `ZCooler-2.0-Hover-Source.zip`：源码包
-  - 87,619 字节 · SHA-256 `90698A8D1CAF719D15AA98AB5A0F0114665D5788102E4E853812B60ACCC71910`
 
 源码与测试已同步到仓库的 `ZCooler2/`、`ZCoolerTests/` 目录，构建方法见仓库 README。
 
@@ -85,4 +81,4 @@ ZCooler 是一个能自动运行的智能笔记本风压式散热器：ESP32 主
 
 ## 验证范围
 
-本机 Release 编译 0 错误 0 警告，1,245 条自动断言通过（采样间隔保存与回退、0–120°C 每 0.1°C 编码、异常温度、迟滞、保护恢复、协议、分帧、迁移、备份及规则）。轻量版通过离屏渲染七页检查（无真实采样、配对或发送），独立版已发布但 Windows 报告启动被取消、未验证运行。两种连接下的首包与状态同步、实体按键、多显卡休眠、托盘热键与长期资源占用等仍待真机逐项验收，不承诺特定资源占用或掉线恢复时间。
+本机 Release 编译 0 错误 0 警告，1,245 条自动断言通过（采样间隔保存与回退、0–120°C 每 0.1°C 编码、异常温度、迟滞、保护恢复、协议、分帧、迁移、备份及规则）。轻量版通过离屏渲染七页检查（无真实采样、配对或发送），并已由作者实机使用验证正常。两种连接下的首包与状态同步、实体按键、多显卡休眠、托盘热键与长期资源占用等仍建议在不同环境逐项验收，不承诺特定资源占用或掉线恢复时间。

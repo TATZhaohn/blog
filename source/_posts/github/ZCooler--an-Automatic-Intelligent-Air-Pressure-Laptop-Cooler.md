@@ -48,9 +48,7 @@ Windows 控制端已用 WPF / .NET 10 全面重写，ESP32 固件（V1.1）无�
 ## 下载
 
 - [GitHub Releases · ZCooler-V2.0](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler/releases/tag/ZCooler-V2.0)
-- `ZCooler-2.0-Hover-Lite.zip`（8,638,298 字节）— 轻量版，需安装 .NET 10 Desktop Runtime x64
-- `ZCooler-2.0-Hover-Standalone.zip`（82,860,511 字节）— 独立版，内含 .NET 10
-- `ZCooler-2.0-Hover-Source.zip`（87,619 字节）— 源码包
+- `ZCooler-2.0-Hover-Lite.zip`（8,638,298 字节）— 轻量版，需安装 .NET 10 Desktop Runtime x64；轻量版已由作者实机使用验证正常
 
 ## 使用要求
 
