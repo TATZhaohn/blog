@@ -7,6 +7,7 @@ toc: false
 
 {% timeline 2026, #6EA6FE %}
 <!-- timeline 12 月 -->
+- [12-31](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler) GitHub 项目：ZCooler 2.0 智能笔记本风压式散热器
 - [12-29](https://github.com/TATZhaohn/BluetoothTray) GitHub 项目：BluetoothTray
 - [12-27](https://www.bilibili.com/video/BV1qR2LzCEZe) 视频：免费换电池？小米手机换电池经验分享！避坑指南、预约妙招全流程攻略来了~
 - [12-06](https://www.bilibili.com/video/BV1VTCuzrEcD) 视频：我怎么感觉小米澎湃OS4是个半成品？小米15升级OS4体验分享
@@ -75,7 +76,6 @@ toc: false
 - [10-02](https://www.bilibili.com/video/BV1zyHpzTEf9) 视频：小爱课表教务系统导入没了？和WakeUp课表有啥区别？【小米手机课程表选择“必…
 <!-- endtimeline -->
 <!-- timeline 09 月 -->
-- [09-19](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler) GitHub 项目：ZCooler--an-Automatic-Intelligent-Air-P…
 - [09-17](https://oshwhub.com/tatzhao/bi-ji-ben-san-re-qi-2-0) 硬件项目：ZCooler-智能笔记本风压式散热器2.0
 - [09-13](https://www.bilibili.com/video/BV1mPpjzPEEr) 视频：澎湃OS3真的有哪些改变/提升吗？【主观使用体验分享】
 - [09-09](https://www.bilibili.com/video/BV1M9aZz5Eke) 视频：我造了一个全自动的笔记本散热器!
