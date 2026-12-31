@@ -1,6 +1,7 @@
 ---
 title: "ZCooler 2.0 智能笔记本风压式散热器"
-date: 2026-12-31 12:00:00
+date: 2025-09-19 12:00:00
+updated: 2026-12-31 12:00:00
 categories:
   - GitHub项目
 tags: ["C#", "WPF", ".NET 10", "ESP32", "GitHub"]

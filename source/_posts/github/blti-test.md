@@ -1,6 +1,7 @@
 ---
 title: "BLTI 搞机圈人格测试"
 date: 2026-04-15 12:00:00
+updated: 2026-04-15 12:00:00
 categories:
   - GitHub项目
 tags: ["HTML", "GitHub"]

@@ -1,6 +1,7 @@
 ---
 title: "本站源码（Hexo + Butterfly）"
 date: 2026-10-20 12:00:00
+updated: 2026-10-20 12:00:00
 categories:
   - GitHub项目
 tags: ["JavaScript", "GitHub"]
