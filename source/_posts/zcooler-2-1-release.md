@@ -91,15 +91,15 @@ ZCooler 2.1 延续原有硬件和固件，新增智能预测策略、温功耗�
 
 以下为 ZCooler 2.1 版本界面截图：
 
-<img src="/img/github/ZCooler/2.1/overview.png" alt="ZCooler 2.1 设备概览与双图趋势" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/overview.png?v=2.1.1" alt="ZCooler 2.1 设备概览与双图趋势" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/2.1/fan.png" alt="ZCooler 2.1 风扇控制与温控策略" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/fan.png?v=2.1.1" alt="ZCooler 2.1 风扇控制与温控策略" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/2.1/trends.png" alt="ZCooler 2.1 实时趋势：温度与功耗双图" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/trends.png?v=2.1.1" alt="ZCooler 2.1 实时趋势：温度与功耗双图" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/2.1/scenes.png" alt="ZCooler 2.1 场景配置" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/scenes.png?v=2.1.1" alt="ZCooler 2.1 场景配置" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/2.1/settings.png" alt="ZCooler 2.1 软件设置" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/settings.png?v=2.1.1" alt="ZCooler 2.1 软件设置" style="width:100%;border-radius:10px">
 
 ## 硬件与开源
 

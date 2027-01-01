@@ -45,21 +45,23 @@ toc: true
 
 ## 界面截图（ZCooler 2.1）
 
-<img src="/img/github/ZCooler/2.1/overview.png" alt="ZCooler 2.1 设备概览与双图趋势" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/overview.png?v=2.1.1" alt="ZCooler 2.1 设备概览与双图趋势" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/2.1/fan.png" alt="ZCooler 2.1 风扇控制与温控策略" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/fan.png?v=2.1.1" alt="ZCooler 2.1 风扇控制与温控策略" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/2.1/light.png" alt="ZCooler 2.1 灯光控制" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/light.png?v=2.1.1" alt="ZCooler 2.1 灯光控制" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/2.1/scenes.png" alt="ZCooler 2.1 场景配置" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/scenes.png?v=2.1.1" alt="ZCooler 2.1 场景配置" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/2.1/trends.png" alt="ZCooler 2.1 实时趋势：温度与功耗双图" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/trends.png?v=2.1.1" alt="ZCooler 2.1 实时趋势：温度与功耗双图" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/2.1/settings.png" alt="ZCooler 2.1 软件设置" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/settings.png?v=2.1.1" alt="ZCooler 2.1 软件设置" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/2.1/device.png" alt="ZCooler 2.1 设备连接" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/diagnostics.png?v=2.1.1" alt="ZCooler 2.1 运行诊断" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/2.1/tray.png" alt="ZCooler 2.1 托盘菜单" style="width:320px;max-width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/device.png?v=2.1.1" alt="ZCooler 2.1 设备连接" style="width:100%;border-radius:10px">
+
+<img src="/img/github/ZCooler/2.1/tray.png?v=2.1.1" alt="ZCooler 2.1 托盘菜单" style="width:320px;max-width:100%;border-radius:10px">
 
 ## 下载
 
