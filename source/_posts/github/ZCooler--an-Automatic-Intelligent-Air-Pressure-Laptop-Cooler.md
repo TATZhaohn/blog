@@ -43,17 +43,23 @@ toc: true
 3. 预测只在已连接、总开关开启、自动模式且曲线不随温度升高而降速时启用；模型预热或功耗数据不足时使用经典结果。
 4. 概览区分实测值与预测补偿；曲线与 CSV 仍为实测数据；温度灯效使用控制温度，可能提前变色。预测效果因笔记本、负载和散热器而异。
 
-## 界面截图
+## 界面截图（ZCooler 2.1）
 
-以下为 2.0 版界面截图，2.1 界面细节以实际软件为准：
+<img src="/img/github/ZCooler/2.1/overview.png" alt="ZCooler 2.1 设备概览与双图趋势" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/overview.png" alt="ZCooler 设备概览" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/fan.png" alt="ZCooler 2.1 风扇控制与温控策略" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/fan.png" alt="ZCooler 风扇控制" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/light.png" alt="ZCooler 2.1 灯光控制" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/light.png" alt="ZCooler 灯光控制" style="width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/scenes.png" alt="ZCooler 2.1 场景配置" style="width:100%;border-radius:10px">
 
-<img src="/img/github/ZCooler/tray.png" alt="ZCooler 托盘菜单" style="width:320px;max-width:100%;border-radius:10px">
+<img src="/img/github/ZCooler/2.1/trends.png" alt="ZCooler 2.1 实时趋势：温度与功耗双图" style="width:100%;border-radius:10px">
+
+<img src="/img/github/ZCooler/2.1/settings.png" alt="ZCooler 2.1 软件设置" style="width:100%;border-radius:10px">
+
+<img src="/img/github/ZCooler/2.1/device.png" alt="ZCooler 2.1 设备连接" style="width:100%;border-radius:10px">
+
+<img src="/img/github/ZCooler/2.1/tray.png" alt="ZCooler 2.1 托盘菜单" style="width:320px;max-width:100%;border-radius:10px">
 
 ## 下载
 
