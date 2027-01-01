@@ -6,14 +6,14 @@ categories:
   - GitHub项目
 tags: ["C#", "WPF", ".NET 10", "ESP32", "GitHub"]
 permalink: projects/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler/
-cover: /img/covers/github/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler.svg?v=2.1
+cover: /img/covers/github/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler.svg?v=2.1.1
 description: "自动运行的智能笔记本风压式散热器：ESP32 主控 + 涡轮风扇，经典蓝牙 SPP 与电脑通信。2.1 控制中心（WPF / .NET 10）新增智能预测温控三档、温度与功耗双图趋势、自动重连限制与清空记录，支持场景保存预测策略、窗口按工…"
 top_img: /img/top-plain.png
 toc: true
 ---
 > 仓库：[ZCooler 2.1 智能笔记本风压式散热器](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler) · 语言 **C#** · 更新于 2027-01-01
 
-<img src="/img/covers/github/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler.svg?v=2.1" alt="ZCooler 2.1 智能笔记本风压式散热器" style="width:100%;border-radius:10px">
+<img src="/img/covers/github/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler.svg?v=2.1.1" alt="ZCooler 2.1 智能笔记本风压式散热器" style="width:100%;border-radius:10px">
 
 ## 这是什么
 

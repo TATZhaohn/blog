@@ -5,14 +5,14 @@ categories:
   - 软件更新
 tags: ["ZCooler", "C#", "WPF", ".NET", "ESP32", "开源"]
 permalink: posts/zcooler-2-1-release/
-cover: /img/covers/github/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler.svg?v=2.1
+cover: /img/covers/github/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler.svg?v=2.1.1
 description: "ZCooler 2.1 发布：PC 控制中心新增智能预测温控三档（保守 / 均衡 / 积极）、温度与功耗双图趋势、自动重连限制与清空记录，并改进场景配置和窗口缩放。继续提供轻量运行包与源码测试包，ESP32 固件 V1.1 无需重刷。"
 toc: true
 top_img: /img/top-plain.png
 ---
 > 仓库：[TATZhaohn/ZCooler](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler) · 新版本：[ZCooler-V2.1](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler/releases/tag/ZCooler-V2.1) · 2027-01-01
 
-<img src="/img/covers/github/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler.svg?v=2.1" alt="ZCooler 2.1 智能笔记本风压式散热器" style="width:100%;border-radius:10px">
+<img src="/img/covers/github/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler.svg?v=2.1.1" alt="ZCooler 2.1 智能笔记本风压式散热器" style="width:100%;border-radius:10px">
 
 ## 更新背景
 
