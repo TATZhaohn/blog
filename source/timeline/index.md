@@ -5,9 +5,14 @@ comments: false
 toc: false
 ---
 
+{% timeline 2027, #6EA6FE %}
+<!-- timeline 01 月 -->
+- [01-01](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler) GitHub 项目：ZCooler 2.1 智能笔记本风压式散热器
+<!-- endtimeline -->
+{% endtimeline %}
+
 {% timeline 2026, #6EA6FE %}
 <!-- timeline 12 月 -->
-- [12-31](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler) GitHub 项目：ZCooler 2.0 智能笔记本风压式散热器
 - [12-29](https://github.com/TATZhaohn/BluetoothTray) GitHub 项目：BluetoothTray
 - [12-27](https://www.bilibili.com/video/BV1qR2LzCEZe) 视频：免费换电池？小米手机换电池经验分享！避坑指南、预约妙招全流程攻略来了~
 - [12-06](https://www.bilibili.com/video/BV1VTCuzrEcD) 视频：我怎么感觉小米澎湃OS4是个半成品？小米15升级OS4体验分享

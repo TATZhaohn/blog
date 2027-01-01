@@ -1,0 +1,104 @@
+---
+title: "ZCooler 2.1：提前响应持续负载，同时看清温度和功耗"
+date: 2027-01-01 21:15:00
+categories:
+  - 软件更新
+tags: ["ZCooler", "C#", "WPF", ".NET", "ESP32", "开源"]
+permalink: posts/zcooler-2-1-release/
+cover: /img/covers/github/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler.svg
+description: "ZCooler 2.1 发布：PC 控制中心新增智能预测温控三档（保守 / 均衡 / 积极）、温度与功耗双图趋势、自动重连限制与清空记录，并改进场景配置和窗口缩放。继续提供轻量运行包与源码测试包，ESP32 固件 V1.1 无需重刷。"
+toc: true
+top_img: /img/top-plain.png
+---
+> 仓库：[TATZhaohn/ZCooler](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler) · 新版本：[ZCooler-V2.1](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler/releases/tag/ZCooler-V2.1) · 2027-01-01
+
+<img src="/img/covers/github/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler.svg" alt="ZCooler 2.1 智能笔记本风压式散热器" style="width:100%;border-radius:10px">
+
+## 更新背景
+
+ZCooler 2.1 延续原有硬件和固件，新增智能预测策略、温功耗双图趋势，并补全自动重连与记录管理，继续提供轻量运行包和源码。
+
+本次仅更新 PC 端，沿用原有 ESP32 V1.1 通信协议，**无需重新刷写固件**。升级后仍默认使用经典温控，原有使用方式不受影响。
+
+## 下载
+
+- [GitHub Release · ZCooler-V2.1](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler/releases/tag/ZCooler-V2.1)
+- [下载 ZCooler 2.1 轻量版（Windows x64 · 8.25 MiB）](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler/releases/download/ZCooler-V2.1/ZCooler-2.1-Lite.zip)
+  - 8,648,519 字节 · SHA-256 `2b74d430eefa077d5ecd388bf0e7686c15f513b8e859b60745cfe62b72ca0cc1`
+- [下载 PC 源码与测试（96.29 KiB）](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler/releases/download/ZCooler-V2.1/ZCooler-2.1-Source.zip)
+  - 98,604 字节 · SHA-256 `e7f14b5b037a6a52bbb73ff1949f3d50f55a22cfc4e27bef72f71577c9821ca3`
+
+仅提供轻量运行包和 PC 源码测试包，不提供内置运行库的独立版。源码与测试也同步在仓库 `ZCooler2/`、`ZCoolerTests/` 目录。
+
+## 运行要求
+
+- 适用 Windows 10 2004（19041）及更新版本，x64
+- 需要安装 [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)
+- 完整解压到固定目录后运行 `ZCooler.exe`，不要单独拷贝 EXE
+- 软件未签名，启动会请求管理员权限
+- 继续使用原有 ESP32 V1.1 硬件与固件，不需要更新硬件或重新刷写固件
+
+## ZCooler 2.1 更新内容
+
+### 智能预测温控
+
+- 在经典「取 CPU / GPU 最高有效温度」策略之外，新增 **保守 / 均衡 / 积极** 三档预测策略
+- 综合升温趋势、持续功耗增量与平滑后的目标 PWM 提前补偿，模型增量上限分别为 **6 / 8 / 10°C**
+- 模型输出不低于经典结果；原有 2°C 迟滞与 5 秒降档确认仍独立生效
+- 概览区分实测值与预测补偿，预测效果因笔记本、负载和散热器而异
+
+### 温度与功耗双图趋势
+
+- 左侧温度、右侧功耗，共用时间范围，悬停联动
+- 分别统计最低 / 平均 / 最高值，可导出 CSV
+- 「清空记录」一次性清除全部时段的趋势、统计和峰值，保留当前读数、预测状态和降档计时
+
+### 自动重连与记录
+
+- 前五次连接失败后分别等待 2 / 5 / 10 / 30 / 30 秒，第六次失败默认停止
+- 取消限制后，从第六次起每次失败等待 120 秒
+- 自动连接需单独启用；达到上限后可手动重新连接，设备验证成功后失败计数清零
+- 采样规则沿用 2.0：已连接时即使收进托盘也按设定间隔采样（默认 2 秒）；仅未连接、窗口隐藏或最小化且未悬停托盘时使用 15 秒节能间隔
+
+### 场景、窗口与灯效
+
+- 每个场景可保存预测策略；自动模式下列表直接显示策略和强度
+- 采样连线按采样模式判断间隔，正常节能采样点连成折线，缺测及过长中断保留空白
+- 未连接时只保留监测、历史及预览，跳过温控计算，不发温度帧
+- 窗口按显示器工作区和 DPI 等比缩小，撤销 / 应用固定在设置标题旁
+- 字标可选静态原图或同步灯光，离线灰色提示可独立关闭，反转 PC 流水预览方向
+
+## 如何使用预测温控
+
+1. 在「场景配置」应用要修改的场景，进入「风扇控制 → 自动 → 温控策略」，选择强度后点击「应用风扇」。
+2. 保守、均衡、积极的模型增量上限分别为 6 / 8 / 10°C。这是控制量，不是承诺的降温幅度，也不是实测风扇转速。
+3. 预测只在已连接、总开关开启、自动模式且曲线不随温度升高而降速时启用；模型预热或所需功耗数据不足时使用经典结果。
+4. 概览区分实测值和预测补偿；曲线与 CSV 仍为实测数据。温度灯效使用控制温度，可能提前变色。
+
+## 升级提示
+
+- 先退出旧版，备份 `%APPDATA%\ZCooler\settings-v2.json` 和已有的 `.bak`，完整解压轻量包后运行 `ZCooler.exe`；若更换程序路径，请检查登录启动任务是否仍指向旧目录
+- 2.1 沿用 2.0 配置路径，可导入旧版场景库，旧场景默认经典温控；新版导出的场景库增加预测字段，旧版可能拒绝导入，回退请保留原备份
+- 清空记录前如需保留旧数据，请先导出 CSV
+- 建议先在低负载下确认温度读数、风扇和灯光正常，再开始高负载使用
+
+## 历史版本
+
+- [ZCooler 2.0 发布：Windows 控制中心全面重做](/posts/zcooler-2-0-release/)
+- [GitHub Release · ZCooler-V2.0](https://github.com/TATZhaohn/ZCooler--an-Automatic-Intelligent-Air-Pressure-Laptop-Cooler/releases/tag/ZCooler-V2.0)
+
+## 界面截图
+
+以下为 2.0 版界面截图，2.1 界面细节以实际软件为准：
+
+<img src="/img/github/ZCooler/overview.png" alt="ZCooler 设备概览" style="width:100%;border-radius:10px">
+
+<img src="/img/github/ZCooler/fan.png" alt="ZCooler 风扇控制" style="width:100%;border-radius:10px">
+
+<img src="/img/github/ZCooler/trend.png" alt="ZCooler 实时趋势" style="width:100%;border-radius:10px">
+
+## 硬件与开源
+
+- PCB / 开源硬件：[嘉立创 OSHUB](https://oshwhub.com/tatzhao/bi-ji-ben-san-re-qi-2-0)
+- 结构件（3D 打印）：[MakerWorld](https://makerworld.com/zh/models/1800144-zcooler-zhi-neng-bi-ji-ben-feng-ya-shi-san-re-qi-2)
+- 效果展示：[B 站视频](https://www.bilibili.com/video/BV1M9aZz5Eke/)
